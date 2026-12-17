@@ -1,0 +1,9 @@
+{
+  "name": "Study & Quest",
+  "short_name": "Study&Quest",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FCEEEE",
+  "theme_color": "#FCEEEE",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
